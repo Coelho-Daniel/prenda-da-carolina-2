@@ -275,13 +275,14 @@
       margin-bottom: 18px;
     }
 
-    .video-wrapper iframe {
+    .video-wrapper video {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
       border: 0;
+      object-fit: contain;
     }
 
     .fallback-note {
@@ -346,18 +347,16 @@
     <!-- Etapa 2: Vídeo -->
     <section id="videoSection" class="video-section">
       <div class="video-wrapper">
-        <iframe
-          src="https://share.gemini.google/y9RQ7TWGYtoS"
-          title="Vídeo de Natal"
-          allow="autoplay; fullscreen; encrypted-media"
-          allowfullscreen>
-        </iframe>
+        <video controls playsinline preload="metadata">
+          <source src="video.mp4" type="video/mp4" />
+          O teu navegador não suporta a reprodução deste vídeo.
+        </video>
       </div>
 
       <p class="fallback-note">
-        Se o vídeo não carregar diretamente aqui dentro, clica no botão abaixo para o abrir em ecrã inteiro:
+        Se o vídeo não carregar aqui, clica no botão abaixo para o abrir diretamente:
       </p>
-      <a class="btn-primary" href="https://share.gemini.google/y9RQ7TWGYtoS" target="_blank" rel="noopener noreferrer">
+      <a class="btn-primary" href="video.mp4" target="_blank" rel="noopener noreferrer">
         ▶️ Abrir Vídeo Diretamente
       </a>
 
